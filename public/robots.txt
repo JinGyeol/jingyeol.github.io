@@ -1,3 +1,19 @@
-# https://www.robotstxt.org/robotstxt.html
-User-agent: *
-Disallow:
+{
+  "name": "jingyeol.github.io",
+  "version": "0.1.0",
+  // -------- homepage 프로퍼티 추가 --------- //
+  "homepage": "https://jingyeol.github.io",
+  // --------------------------------------- //
+  "private": true,
+  "dependencies": {},
+  "scripts": {
+  // --- predeploy 및 deploy 스크립트 추가 --- //
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
+  // --------------------------------------- //
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+}
